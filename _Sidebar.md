@@ -10,6 +10,7 @@
 - [Lançamentos e pendências](Lancamentos-e-pendencias)
 - [Metas, períodos e cálculos](Metas-periodos-e-calculos)
 - [Conferência, prévia e fechamento](Conferencia-previa-e-fechamento)
+- [PA das vendedoras](PA-das-vendedoras)
 - [Perfis e acesso](Perfis-e-acesso)
 
 ### Referência técnica

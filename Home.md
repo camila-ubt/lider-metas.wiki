@@ -1,6 +1,6 @@
 # Líder Metas
 
-Bem-vindo à documentação do **Líder Metas**, uma aplicação web de uso interno para registrar vendas, acompanhar metas e apoiar a leitura gerencial dos resultados.
+Bem-vindo à documentação do **Líder Metas**, uma aplicação web de uso interno para registrar vendas, acompanhar metas, conferir o PA das vendedoras e apoiar a leitura gerencial dos resultados.
 
 ## O que você encontra nesta Wiki
 
@@ -22,6 +22,8 @@ Bem-vindo à documentação do **Líder Metas**, uma aplicação web de uso inte
 | lançar ou corrigir uma venda | [Lançamentos e pendências](Lancamentos-e-pendencias) |
 | entender metas e cálculos | [Metas, períodos e cálculos](Metas-periodos-e-calculos) |
 | preparar a reunião mensal | [Conferência, prévia e fechamento](Conferencia-previa-e-fechamento) |
+| conferir vendas, peças e PA das vendedoras | [PA das vendedoras](PA-das-vendedoras) |
+| aprovar, desativar ou reativar uma vendedora | [Perfis e acesso](Perfis-e-acesso) |
 | conhecer a parte técnica | [Arquitetura](Arquitetura) |
 | consultar segurança e permissões | [Banco de dados e segurança](Banco-de-dados-e-seguranca) |
 
@@ -35,7 +37,7 @@ Os valores de venda e as metas reais não fazem parte desta documentação públ
 
 ## Estado do projeto
 
-- versão estável atual: **v1.0.0**;
+- versão estável atual: **v1.2.0**;
 - branch principal protegida por Pull Request;
 - aplicação integrada ao Supabase e publicada pela Vercel;
 - acesso aos dados condicionado à autenticação e às políticas do banco.

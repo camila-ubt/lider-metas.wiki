@@ -30,6 +30,26 @@ Quando não houver funcionamento em um período, use a opção específica para 
 5. A prévia indica pendências e estima o fechamento.
 6. Após o encerramento, o relatório consolida o resultado final.
 
+## Fluxo de conferência do PA
+
+1. Abra **PA das vendedoras** e confirme o mês selecionado.
+2. Escolha a vendedora para ver os totais por loja.
+3. Abra a loja e confira vendas, peças e PA dia a dia.
+4. Se houver divergência, corrija o lançamento e confira os totais atualizados.
+5. Quando os dados estiverem corretos, selecione **Aprovar lançamentos** na loja correspondente.
+
+Uma correção gera um aviso no PA da vendedora. Se um lançamento já aprovado for alterado depois, a aprovação da loja é removida automaticamente e a conferência deve ser refeita.
+
+## Fluxo de aprovação de vendedoras
+
+1. Abra **Vendedoras**.
+2. Entre em **Solicitações pendentes**.
+3. Confira nome, número Athos e data do cadastro.
+4. Selecione **Aprovar e ativar**.
+5. Use **Vendedoras cadastradas** para filtrar perfis ativos, desativados ou todos.
+
+Ao desligar alguém da equipe, use **Desativar perfil** para bloquear o acesso sem apagar o histórico. O mesmo perfil pode ser reativado posteriormente.
+
 ## Cuidados importantes
 
 - mês, data, loja e período devem ser confirmados antes de salvar;

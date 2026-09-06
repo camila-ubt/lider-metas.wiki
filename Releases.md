@@ -1,5 +1,37 @@
 # Releases
 
+## v1.2.0 — Integração e gestão do PA
+
+Publicada em **6 de setembro de 2026**.
+
+### PA das vendedoras
+
+- nova aba **PA das vendedoras**, exclusiva da gestão;
+- resumo mensal por vendedora com dias válidos, vendas, peças, PA e premiação prevista;
+- totais separados por loja;
+- detalhamento diário dos lançamentos;
+- aprovação dos lançamentos por vendedora, mês e loja;
+- correção administrativa de vendas e peças;
+- aviso automático no PA da vendedora quando um lançamento é corrigido;
+- alteração posterior de um lançamento invalida a aprovação da loja para nova conferência.
+
+### Perfis das vendedoras
+
+- nova aba administrativa **Vendedoras**;
+- novos cadastros entram como solicitações pendentes;
+- aprovação e ativação do acesso diretamente pelo Líder Metas;
+- separação entre solicitações pendentes e vendedoras já cadastradas;
+- filtros de perfis ativos, desativados e todos;
+- desativação com preservação do histórico;
+- reativação sem necessidade de novo cadastro;
+- sincronização do acesso entre o Líder Metas e o Cálculo PA.
+
+### Segurança e dados
+
+- somente perfis administrativos ativos podem gerenciar o acesso das vendedoras;
+- registro da primeira aprovação para distinguir novos pedidos de perfis desativados;
+- operações de correção e notificação do PA gravadas de forma integrada no banco.
+
 ## v1.0.0 — Primeira versão oficial
 
 Publicada em **31 de agosto de 2026**.
