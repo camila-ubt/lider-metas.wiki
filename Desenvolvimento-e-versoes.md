@@ -20,7 +20,7 @@ O rodapé e o Manual do usuário exibem essa versão automaticamente.
 
 A Wiki usa o marcador:
 
-`1.15.0`
+`1.16.0`
 
 Na sincronização, o GitHub Actions substitui o marcador pela versão definida no `package.json`.
 
